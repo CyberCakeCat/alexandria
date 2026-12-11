@@ -1,0 +1,50 @@
+﻿Step,Wire,Type,From,To,Colour,What
+2,p1,male-male,a22,top red rail (3V3),#ef4444,3V3 → top red rail
+2,p2,male-male,a1,top blue rail (GND),#1f2937,GND → top blue rail
+2,p3,male-male,a2,bottom red rail (5V),#f97316,5V → bottom red rail (goes over the board)
+2,p4,male-male,j1,bottom blue rail (GND),#1f2937,GND → bottom blue rail
+3,h1,male-male,a5,b24,#3b82f6,IO12 SCK → hub column 24
+3,h2,male-male,a6,b25,#06b6d4,IO11 MOSI → hub column 25
+3,s1,female-male,screen VCC,top red rail (3V3),#ef4444,Screen VCC → top red rail (3V3)
+3,s2,female-male,screen GND,top blue rail (GND),#1f2937,Screen GND → top blue rail
+3,s3,female-male,screen CS,a7,#e5e7eb,CS → IO10
+3,s4,female-male,screen RESET,a3,#9ca3af,RESET → IO14
+3,s5,female-male,screen DC/RS,a8,#a855f7,DC/RS → IO9
+3,s6,female-male,screen SDI(MOSI),c25,#06b6d4,SDI(MOSI) → hub 25
+3,s7,female-male,screen SCK,c24,#3b82f6,SCK → hub 24
+3,s8,female-male,screen LED,j17,#facc15,LED (backlight) → IO42
+3,s9,female-male,screen T_CLK,d24,#3b82f6,T_CLK → hub 24
+3,s10,female-male,screen T_CS,j5,#92400e,T_CS → IO21
+3,s11,female-male,screen T_DIN,d25,#06b6d4,T_DIN → hub 25
+3,s12,female-male,screen T_DO,a4,#22c55e,T_DO → IO13
+3,s13,female-male,screen T_IRQ,j16,#ec4899,T_IRQ → IO41
+3,d1,female-male,screen SD header SD_CS,a18,#a855f7,SD_CS → IO5
+3,d2,female-male,screen SD header SD_MOSI,a17,#06b6d4,SD_MOSI → IO6
+3,d3,female-male,screen SD header SD_MISO,a15,#22c55e,SD_MISO → IO15
+3,d4,female-male,screen SD header SD_SCK,a16,#3b82f6,SD_SCK → IO7
+4,k1,male-male,j14,c49,#ec4899,IO39 → button ◀ (left leg)
+4,k2,male-male,a19,c52,#ec4899,IO4 → button ▲ (left leg)
+4,k3,male-male,j6,c55,#ec4899,IO47 → button ● (left leg)
+4,k4,male-male,a14,c58,#ec4899,IO16 → button ▼ (left leg)
+4,k5,male-male,j15,c61,#ec4899,IO40 → button ▶ (left leg)
+4,kg1,male-male,j51,bottom blue rail (GND),#1f2937,Button ◀ right leg → GND
+4,kg2,male-male,j54,bottom blue rail (GND),#1f2937,Button ▲ right leg → GND
+4,kg3,male-male,j57,bottom blue rail (GND),#1f2937,Button ● right leg → GND
+4,kg4,male-male,j60,bottom blue rail (GND),#1f2937,Button ▼ right leg → GND
+4,kg5,male-male,j63,bottom blue rail (GND),#1f2937,Button ▶ right leg → GND
+5,t1,male-male,a11,j26,#e5e7eb,IO8 → column 26 (torch)
+5,t2,male-male,h28,bottom blue rail (GND),#1f2937,Emitter E → GND
+5,t3,male-male,h34,h30,#9ca3af,LED1 minus → collector column 30
+5,t4,male-male,h37,i30,#9ca3af,LED2 minus → collector column 30
+5,t5,male-male,h40,j30,#9ca3af,LED3 minus → collector column 30
+8,l1,male-male,j13,half breadboard a20,#06b6d4,IO38 (ESP TX) → LoRa GPIO48 (RX)
+8,l2,male-male,a10,half breadboard a19,#a855f7,LoRa GPIO47 (TX) → IO3 (ESP RX)
+8,l3,male-male,half breadboard a7,bottom blue rail (GND),#1f2937,LoRa GND → bottom blue rail
+6,c1,male-male,b27,top red rail (3V3),#ef4444,Compass VCC → 3V3
+6,c2,male-male,b28,top blue rail (GND),#1f2937,Compass GND → GND
+6,c3,male-male,j18,b29,#facc15,IO2 SCL → compass SCL
+6,c4,male-male,j19,b30,#22c55e,IO1 SDA → compass SDA
+7,g1,male-male,b36,top red rail (3V3),#ef4444,GPS VCC → 3V3
+7,g2,male-male,b39,top blue rail (GND),#1f2937,GPS GND → GND
+7,g3,male-male,a13,b37,#22c55e,IO17 (ESP TX) → GPS RX
+7,g4,male-male,a12,b38,#f97316,GPS TX → IO18 (ESP RX)

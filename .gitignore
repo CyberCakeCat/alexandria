@@ -1,0 +1,6 @@
+# your Wi-Fi password lives here: never commit it
+secrets.h
+.DS_Store
+build/
+*.bin
+*.elf
