@@ -1,0 +1,57 @@
+﻿Step,Wire,Type,From,To,Colour,What
+7,b1,power line,3V3 line col 2 row 20,3V3 line col 50 row 20,#ef4444,3V3 line: red wire along row 20
+7,b2,power line,GND line col 1 row 22,GND line col 53 row 22,#1f2937,GND line: black wire along row 22
+7,p1,wire underneath,col 22 row 24,3V3 line col 22 row 20,#ef4444,ESP32 3V3 → 3V3 line
+7,p2,wire underneath,col 1 row 24,GND line col 1 row 22,#1f2937,ESP32 GND → GND line
+7,p3,wire underneath,col 2 row 24,col 26 row 30,#f97316,ESP32 5V → microSD VCC
+7,p4,wire underneath,col 26 row 30,col 40 row 7,#f97316,5V → R2 lower end
+7,p5,wire underneath,col 40 row 7,col 44 row 7,#f97316,5V → R3 lower end
+7,p6,wire underneath,col 44 row 7,col 52 row 7,#f97316,5V → R4 lower end
+8,s1,wire underneath,col 1 row 5,3V3 line col 2 row 20,#ef4444,Screen VCC → 3V3 line
+8,s2,wire underneath,col 1 row 6,GND line col 3 row 22,#1f2937,Screen GND → GND line
+8,s3,wire underneath,col 7 row 24,col 1 row 7,#e5e7eb,IO10 → CS
+8,s4,wire underneath,col 3 row 24,col 1 row 8,#9ca3af,IO14 → RESET
+8,s5,wire underneath,col 8 row 24,col 1 row 9,#a855f7,IO9 → DC/RS
+8,s6,wire underneath,col 6 row 24,col 1 row 10,#06b6d4,IO11 → SDI(MOSI)
+8,s7,wire underneath,col 5 row 24,col 1 row 11,#3b82f6,IO12 → SCK
+8,s8,wire underneath,col 17 row 33,col 1 row 12,#facc15,IO42 → LED (backlight)
+8,s9,short bridge,col 1 row 11,col 1 row 14,#3b82f6,SCK → T_CLK (touch shares the clock)
+8,s10,wire underneath,col 5 row 33,col 1 row 15,#92400e,IO21 → T_CS
+8,s11,short bridge,col 1 row 10,col 1 row 16,#06b6d4,SDI → T_DIN (touch shares MOSI)
+8,s12,wire underneath,col 4 row 24,col 1 row 17,#22c55e,IO13 → T_DO
+8,s13,wire underneath,col 16 row 33,col 1 row 18,#ec4899,IO41 → T_IRQ
+8,d1,wire underneath,col 18 row 24,col 26 row 26,#a855f7,IO5 → SD CS
+8,d2,wire underneath,col 16 row 24,col 26 row 27,#3b82f6,IO7 → SD SCK
+8,d3,wire underneath,col 17 row 24,col 26 row 28,#06b6d4,IO6 → SD MOSI
+8,d4,wire underneath,col 15 row 24,col 26 row 29,#22c55e,IO15 → SD MISO
+8,d5,wire underneath,col 26 row 31,col 22 row 33,#1f2937,SD GND → ESP32 GND (J3)
+8,k1,wire underneath,col 19 row 24,col 45 row 4,#ec4899,IO4 → button ▲
+8,k2,wire underneath,col 14 row 33,col 41 row 8,#ec4899,IO39 → button ◀
+8,k3,wire underneath,col 6 row 33,col 45 row 8,#ec4899,IO47 → button ●
+8,k4,wire underneath,col 15 row 33,col 49 row 8,#ec4899,IO40 → button ▶
+8,k5,wire underneath,col 14 row 24,col 45 row 12,#ec4899,IO16 → button ▼
+8,kg1,wire underneath,col 41 row 10,col 45 row 10,#1f2937,◀ ground → ● ground
+8,kg2,wire underneath,col 48 row 10,col 49 row 10,#1f2937,● ground → ▶ ground
+8,kg3,wire underneath,col 48 row 6,col 48 row 10,#1f2937,▲ ground → ● ground
+8,kg4,wire underneath,col 45 row 14,col 45 row 10,#1f2937,▼ ground → ● ground
+8,kg5,wire underneath,col 49 row 10,GND line col 49 row 22,#1f2937,Buttons ground → GND line
+8,t1,wire underneath,col 11 row 24,col 28 row 12,#e5e7eb,IO8 → R1 (1 kΩ)
+8,t2,wire underneath,col 32 row 12,col 34 row 10,#e5e7eb,R1 → Q1 base
+8,t3,wire underneath,col 33 row 10,GND line col 33 row 22,#1f2937,Q1 emitter → GND line
+8,t4,wire underneath,col 40 row 3,col 40 row 1,#f97316,R2 → LED1 + (long leg)
+8,t5,wire underneath,col 44 row 3,col 46 row 1,#f97316,R3 → LED2 +
+8,t6,wire underneath,col 52 row 3,col 52 row 1,#f97316,R4 → LED3 +
+8,t7,wire underneath,col 41 row 1,col 35 row 10,#9ca3af,LED1 − → Q1 collector
+8,t8,wire underneath,col 47 row 1,col 41 row 1,#9ca3af,LED2 − → LED1 −
+8,t9,wire underneath,col 53 row 1,col 47 row 1,#9ca3af,LED3 − → LED2 −
+8,c1,wire underneath,col 41 row 15,3V3 line col 41 row 20,#ef4444,Compass VCC → 3V3 line
+8,c2,wire underneath,col 42 row 15,GND line col 42 row 22,#1f2937,Compass GND → GND line
+8,c3,wire underneath,col 18 row 33,col 43 row 15,#facc15,IO2 → SCL
+8,c4,wire underneath,col 19 row 33,col 44 row 15,#22c55e,IO1 → SDA
+8,g1,short bridge,col 50 row 21,3V3 line col 50 row 20,#ef4444,GPS VCC → 3V3 line
+8,g2,short bridge,col 53 row 21,GND line col 53 row 22,#1f2937,GPS GND → GND line
+8,g3,wire underneath,col 13 row 24,col 51 row 21,#22c55e,IO17 (ESP TX) → GPS RX
+8,g4,wire underneath,col 12 row 24,col 52 row 21,#f97316,GPS TX → IO18 (ESP RX)
+10,l1,wire to LoRa carrier,col 13 row 33,Heltec GPIO48 (carrier hole next to it),#06b6d4,IO38 (ESP TX) → LoRa GPIO48 (RX)
+10,l2,wire to LoRa carrier,col 10 row 24,Heltec GPIO47 (carrier hole next to it),#a855f7,LoRa GPIO47 (TX) → IO3 (ESP RX)
+10,l3,wire to LoRa carrier,GND line col 12 row 22,Heltec GND (carrier hole next to it),#1f2937,GND line → LoRa GND

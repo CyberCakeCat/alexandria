@@ -1,0 +1,9 @@
+﻿Group,Item,Qty,Price GBP incl VAT,Estimate,Shop,Link,Checked,Status,Note
+new for soldering,"Perfboard 9 × 15 cm, double-sided, 2.54 mm",1,2.00,ESTIMATE,Kunkune / Amazon UK,,,only if missing,You have perfboards: check the size
+new for soldering,"Female header strip 1 × 40, 2.54 mm",3,2.00,ESTIMATE,Kunkune / Amazon UK,,,buy,Cut to 22 + 22 + 14 + 6 + 5 + 4 (+ 18 + 18 for LoRa). Just enough: cut carefully
+new for soldering,Micro SD card module (SPI),1,0.99,,Kunkune,https://kunkune.co.uk/shop/arduino-sensors/micro-sd-card-module-for-arduino/,01.12.2026,buy,
+new for soldering,"Hook-up wire 24 AWG, 6 colours",1,4.00,ESTIMATE,Amazon UK,,,only if missing,Check your soldering kit first
+new for soldering,Nylon standoffs M3 × 11 mm + foam tape,2,2.00,ESTIMATE,Amazon UK,,,buy,
+from AXB-01,"ESP32-S3, screen, compass, GPS, buttons, LEDs, resistors, transistor, Heltec LoRa V3",1,0.00,,From the breadboard AXB-01,,,have,
+LoRa backpack (optional),Perfboard 5 × 7 cm (LoRa carrier),1,1.50,ESTIMATE,Kunkune / Amazon UK,,,only if missing,Only for the LoRa backpack. You may have one in your perfboard pack
+LoRa backpack (optional),"M3 nylon standoff kit (25 mm ×4 for the carrier, 30 mm ×4 feet)",1,8.00,ESTIMATE,Amazon UK,,,buy,"If you buy this kit, skip the 11 mm standoffs above: it has them"

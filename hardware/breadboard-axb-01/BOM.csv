@@ -1,0 +1,13 @@
+﻿Stage,Item,Qty,Price GBP incl VAT,Estimate,Shop,Link,Checked,Status,Note
+A,"ESP32-S3-DevKitC-1 N16R8 (44-pin clone, 2× USB-C)",1,8.90,,Kunkune,https://kunkune.co.uk/shop/esp32-esp8266/esp32-s3-development-board-2-4g-wifi-module-for-arduino-esp-idf-esp32-s3-wroom-1-n8r2-n16r8-44pin-type-c-8m-psram-esp32-s3/,01.12.2026,buy,Pick the N16R8 option
+A,3.5″ SPI TFT 480×320 ILI9488 + XPT2046 touch + microSD (LCDwiki MSP3520 type),1,17.00,ESTIMATE,eBay / OnBuy,https://www.onbuy.com/gb/p/35-inch-tft-lcd-display-screen-spi-serial-lcd-module-480x320-tft-modu~p150383387/,,buy,Choose the WITH TOUCH version. AliExpress ≈ £8 but 2–3 weeks
+A,"Dupont wires female–male 20 cm, pack of 40",1,2.50,ESTIMATE,Kunkune / Amazon UK,,,buy,Need 17 for the screen
+B,GY-271 compass QMC5883L,1,3.90,,Kunkune,https://kunkune.co.uk/shop/arduino-sensors/gy-271-qmc5883l-3-axis-digital-compass-module-for-robotics-and-drones/,01.12.2026,buy,
+B,GY-NEO6MV2 GPS + ceramic antenna,1,7.45,,eBay (UK seller),https://www.ebay.com/itm/193542767746,01.12.2026,buy,Kunkune has it for £4.90 but out of stock today
+A,Breadboard 830 + 65 jumpers + power module,1,4.90,,Kunkune,https://kunkune.co.uk/shop/compatible-with-arduino-compatible-starter-kits/prototype-bread-board-kit-65-jumper-wires-breadboard-power-module/,01.12.2026,only if missing,Only if you have no free 830
+A,microSD 32 GB,1,6.00,ESTIMATE,Amazon UK,,,only if missing,Only if you have no free card
+A,6 mm tactile buttons,5,0.00,,You have 50,,,have,
+B,"White 5 mm LEDs ×3, 100 Ω ×3, 1 kΩ ×1, NPN S8050/2N2222 ×1",1,0.00,,"BOJACK kit, check",,,check inventory,
+C,Heltec WiFi LoRa 32 V3 (868 MHz) + antenna,1,0.00,,You have 2: check they are 868 MHz,,,have,
+C,"Half breadboard, 400 holes",1,2.00,ESTIMATE,Kunkune / Amazon UK,,,only if missing,Only for the LoRa board
+A,USB-C data cable,1,0.00,,Check yours carries data,,,check inventory,
